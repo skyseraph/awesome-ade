@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+  <title id="title">Research papers per year</title>
+  <desc id="desc">A bar chart by submission year: 1 in 2021, 10 in 2022, 41 in 2023, 77 in 2024, 130 in 2025, 309 in 2026.</desc>
+  <rect x="1" y="1" width="958" height="398" rx="18" fill="#0e1116" stroke="#262d37"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="32" y="54" font-size="18" font-weight="700" fill="#f1f5f9">Research papers per year</text>
+    <text x="928" y="54" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="end">568 papers</text>
+    <path d="M72 350H928" stroke="#262d37"/>
+    <text x="60" y="354" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">0</text>
+    <path d="M72 286.5H928" stroke="#262d37"/>
+    <text x="60" y="290.5" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">100</text>
+    <path d="M72 223H928" stroke="#262d37"/>
+    <text x="60" y="227" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">200</text>
+    <path d="M72 159.5H928" stroke="#262d37"/>
+    <text x="60" y="163.5" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">300</text>
+    <path d="M72 96H928" stroke="#262d37"/>
+    <text x="60" y="100" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end">400</text>
+    <rect x="91.3" y="349.4" width="104" height="0.6" rx="8" fill="#a5b4fc"/>
+    <text x="143.33333333333331" y="339.365" font-size="16" font-weight="700" fill="#f1f5f9" text-anchor="middle">1</text>
+    <text x="143.33333333333331" y="378" font-size="14" font-weight="500" fill="#cbd5e1" text-anchor="middle">2021</text>
+    <rect x="234.0" y="343.6" width="104" height="6.4" rx="8" fill="#a5b4fc"/>
+    <text x="286" y="333.65" font-size="16" font-weight="700" fill="#f1f5f9" text-anchor="middle">10</text>
+    <text x="286" y="378" font-size="14" font-weight="500" fill="#cbd5e1" text-anchor="middle">2022</text>
+    <rect x="376.7" y="324.0" width="104" height="26.0" rx="8" fill="#a5b4fc"/>
+    <text x="428.66666666666663" y="313.965" font-size="16" font-weight="700" fill="#f1f5f9" text-anchor="middle">41</text>
+    <text x="428.66666666666663" y="378" font-size="14" font-weight="500" fill="#cbd5e1" text-anchor="middle">2023</text>
+    <rect x="519.3" y="301.1" width="104" height="48.9" rx="8" fill="#a5b4fc"/>
+    <text x="571.3333333333334" y="291.105" font-size="16" font-weight="700" fill="#f1f5f9" text-anchor="middle">77</text>
+    <text x="571.3333333333334" y="378" font-size="14" font-weight="500" fill="#cbd5e1" text-anchor="middle">2024</text>
+    <rect x="662.0" y="267.4" width="104" height="82.5" rx="8" fill="#a5b4fc"/>
+    <text x="714" y="257.45" font-size="16" font-weight="700" fill="#f1f5f9" text-anchor="middle">130</text>
+    <text x="714" y="378" font-size="14" font-weight="500" fill="#cbd5e1" text-anchor="middle">2025</text>
+    <rect x="804.7" y="153.8" width="104" height="196.2" rx="8" fill="#a5b4fc"/>
+    <text x="856.6666666666666" y="143.785" font-size="16" font-weight="700" fill="#f1f5f9" text-anchor="middle">309</text>
+    <text x="856.6666666666666" y="378" font-size="14" font-weight="500" fill="#cbd5e1" text-anchor="middle">2026</text>
+  </g>
+</svg>

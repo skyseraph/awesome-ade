@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="770" viewBox="0 0 1120 770" role="img" aria-labelledby="title desc">
+  <title id="title">The Awesome ADE layer map</title>
+  <desc id="desc">A left-to-right tree: the ADE layer splits into four informal groups, The agent, What it knows, Where it runs, and How it fits, each with three layers and example papers and projects.</desc>
+  <rect x="1" y="1" width="1118" height="768" rx="20" fill="#0e1116" stroke="#262d37"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="32" y="41" fill="#f1f5f9" font-size="22" font-weight="750">Where does work sit in the agentic development environment?</text>
+    <text x="32" y="67" fill="#cbd5e1" font-size="14">One reading path through the collection, following the ADE layer: papers above, projects below</text>
+    <text x="722" y="67" fill="#94a3b8" font-size="12" letter-spacing="1.5">EXAMPLES</text>
+    <g fill="none" stroke="#312e81" stroke-width="2">
+      <path d="M192 420h20V177.0h20"/>
+      <path d="M192 420h20V339.0h20"/>
+      <path d="M192 420h20V501.0h20"/>
+      <path d="M192 420h20V663.0h20"/>
+    </g>
+    <rect x="32" y="389" width="160" height="62" rx="13" fill="#a5b4fc"/>
+    <text x="112" y="415" text-anchor="middle" fill="#0e1116" font-size="18" font-weight="700">ADE layer</text>
+    <text x="112" y="436" text-anchor="middle" fill="#3730a3" font-size="12">What does the work study?</text>
+    <rect x="232" y="100.0" width="150" height="154" rx="12" fill="#20253a"/>
+    <text x="307" y="183.0" text-anchor="middle" fill="#c7d2fe" font-size="16" font-weight="650">The agent</text>
+    <rect x="232" y="262.0" width="150" height="154" rx="12" fill="#20253a"/>
+    <text x="307" y="345.0" text-anchor="middle" fill="#c7d2fe" font-size="16" font-weight="650">What it knows</text>
+    <rect x="232" y="424.0" width="150" height="154" rx="12" fill="#20253a"/>
+    <text x="307" y="507.0" text-anchor="middle" fill="#c7d2fe" font-size="16" font-weight="650">Where it runs</text>
+    <rect x="232" y="586.0" width="150" height="154" rx="12" fill="#20253a"/>
+    <text x="307" y="669.0" text-anchor="middle" fill="#c7d2fe" font-size="16" font-weight="650">How it fits</text>
+    <g fill="none" stroke="#312e81" stroke-width="2">
+      <path d="M382 177.0h20V123.0h20"/>
+      <path d="M382 177.0h20V177.0h20"/>
+      <path d="M382 177.0h20V231.0h20"/>
+      <path d="M382 339.0h20V285.0h20"/>
+      <path d="M382 339.0h20V339.0h20"/>
+      <path d="M382 339.0h20V393.0h20"/>
+      <path d="M382 501.0h20V447.0h20"/>
+      <path d="M382 501.0h20V501.0h20"/>
+      <path d="M382 501.0h20V555.0h20"/>
+      <path d="M382 663.0h20V609.0h20"/>
+      <path d="M382 663.0h20V663.0h20"/>
+      <path d="M382 663.0h20V717.0h20"/>
+    </g>
+    <rect x="422" y="100" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="128" fill="#f1f5f9" font-size="15" font-weight="650">Agent &amp; harness</text>
+    <text x="722" y="122" fill="#f1f5f9" font-size="15" font-weight="600">JIT-Agent · Harness-Zero · HarnessTax</text>
+    <text x="722" y="143" fill="#cbd5e1" font-size="13">Claude Code · OpenCode · OpenHands</text>
+    <rect x="422" y="154" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="182" fill="#f1f5f9" font-size="15" font-weight="650">Orchestration</text>
+    <text x="722" y="176" fill="#f1f5f9" font-size="15" font-weight="600">MetaGPT · ChatDev</text>
+    <text x="722" y="197" fill="#cbd5e1" font-size="13">OpenHands · MetaGPT · Multica</text>
+    <rect x="422" y="208" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="236" fill="#f1f5f9" font-size="15" font-weight="650">Human-agent collaboration</text>
+    <text x="722" y="230" fill="#f1f5f9" font-size="15" font-weight="600">Why AI Agents Still Need You</text>
+    <text x="722" y="251" fill="#cbd5e1" font-size="13">VS Code · Zed · Void</text>
+    <rect x="422" y="262" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="290" fill="#f1f5f9" font-size="15" font-weight="650">Context &amp; code intelligence</text>
+    <text x="722" y="284" fill="#f1f5f9" font-size="15" font-weight="600">Agentless · RPG-Encoder · SWEzze</text>
+    <text x="722" y="305" fill="#cbd5e1" font-size="13">graphify · serena · Context7</text>
+    <rect x="422" y="316" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="344" fill="#f1f5f9" font-size="15" font-weight="650">Memory &amp; skills</text>
+    <text x="722" y="338" fill="#f1f5f9" font-size="15" font-weight="600">Voyager · Guardrails Beat Guidance</text>
+    <text x="722" y="359" fill="#cbd5e1" font-size="13">claude-mem · superpowers · agentskills</text>
+    <rect x="422" y="370" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="398" fill="#f1f5f9" font-size="15" font-weight="650">Model &amp; training</text>
+    <text x="722" y="392" fill="#f1f5f9" font-size="15" font-weight="600">SWE-Master · SWE-smith · R2E-Gym</text>
+    <text x="722" y="413" fill="#cbd5e1" font-size="13">SWE-Gym · SWE-smith · DeepSWE</text>
+    <rect x="422" y="424" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="452" fill="#f1f5f9" font-size="15" font-weight="650">Environment &amp; execution</text>
+    <text x="722" y="446" fill="#f1f5f9" font-size="15" font-weight="600">Terminal-Bench · SWE-Gym</text>
+    <text x="722" y="467" fill="#cbd5e1" font-size="13">OpenSandbox · E2B · worktrunk</text>
+    <rect x="422" y="478" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="506" fill="#f1f5f9" font-size="15" font-weight="650">Feedback &amp; verification</text>
+    <text x="722" y="500" fill="#f1f5f9" font-size="15" font-weight="600">SWE-Review · Agentless</text>
+    <text x="722" y="521" fill="#cbd5e1" font-size="13">open-code-review · gstack</text>
+    <rect x="422" y="532" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="560" fill="#f1f5f9" font-size="15" font-weight="650">Security &amp; safety</text>
+    <text x="722" y="554" fill="#f1f5f9" font-size="15" font-weight="600">HarnessAudit · HarnessSafe</text>
+    <text x="722" y="575" fill="#cbd5e1" font-size="13">security-audit-skill · codex-security</text>
+    <rect x="422" y="586" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="614" fill="#f1f5f9" font-size="15" font-weight="650">Workflow &amp; lifecycle</text>
+    <text x="722" y="608" fill="#f1f5f9" font-size="15" font-weight="600">MetaGPT · ChatDev</text>
+    <text x="722" y="629" fill="#cbd5e1" font-size="13">Claude Code Action · Codex Action</text>
+    <rect x="422" y="640" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="668" fill="#f1f5f9" font-size="15" font-weight="650">Evaluation &amp; measurement</text>
+    <text x="722" y="662" fill="#f1f5f9" font-size="15" font-weight="600">SWE-bench · EvalPlus · SWE-PolyBench</text>
+    <text x="722" y="683" fill="#cbd5e1" font-size="13">SWE-bench · Harbor · Terminal-Bench</text>
+    <rect x="422" y="694" width="260" height="46" rx="12" fill="#1a2028" stroke="#262d37"/>
+    <text x="440" y="722" fill="#f1f5f9" font-size="15" font-weight="650">Adoption &amp; impact</text>
+    <text x="722" y="716" fill="#f1f5f9" font-size="15" font-weight="600">AI IDEs or Autonomous Agents?</text>
+  </g>
+</svg>

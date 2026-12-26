@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="484" viewBox="0 0 960 484" role="img" aria-labelledby="title desc">
+  <title id="title">从 IDE 到 ADE</title>
+  <desc id="desc">五行对比 IDE 与智能体开发环境：补全变成写出变更的智能体，编译错误变成测试与审查，扩展变成技能与工具，调试器变成轨迹与日志，开发者从编辑文件变成引导与合并。</desc>
+  <rect x="1" y="1" width="958" height="482" rx="18" fill="#0e1116" stroke="#262d37"/>
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', -apple-system, sans-serif">
+    <text x="52" y="60" font-size="17" font-weight="700" fill="#f1f5f9">IDE：你来写，工具辅助</text>
+    <text x="528" y="60" font-size="17" font-weight="700" fill="#c7d2fe">ADE：智能体来写，你来掌舵</text>
+    <rect x="32" y="84" width="420" height="60" rx="12" fill="#12161c" stroke="#262d37"/>
+    <rect x="508" y="84" width="420" height="60" rx="12" fill="#20253a" stroke="#262d37"/>
+    <text x="52" y="119" font-size="14.5" font-weight="500" fill="#cbd5e1">补全建议接下来的几个 token</text>
+    <text x="528" y="119" font-size="14.5" font-weight="650" fill="#f1f5f9">智能体规划并写出整个变更</text>
+    <path d="M464 114H488" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M488 107 496 114 488 121" fill="none" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="32" y="154" width="420" height="60" rx="12" fill="#12161c" stroke="#262d37"/>
+    <rect x="508" y="154" width="420" height="60" rx="12" fill="#20253a" stroke="#262d37"/>
+    <text x="52" y="189" font-size="14.5" font-weight="500" fill="#cbd5e1">编译器与类型检查器报告错误</text>
+    <text x="528" y="189" font-size="14.5" font-weight="650" fill="#f1f5f9">测试、构建与审查验证结果</text>
+    <path d="M464 184H488" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M488 177 496 184 488 191" fill="none" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="32" y="224" width="420" height="60" rx="12" fill="#12161c" stroke="#262d37"/>
+    <rect x="508" y="224" width="420" height="60" rx="12" fill="#20253a" stroke="#262d37"/>
+    <text x="52" y="259" font-size="14.5" font-weight="500" fill="#cbd5e1">扩展为编辑器添加命令</text>
+    <text x="528" y="259" font-size="14.5" font-weight="650" fill="#f1f5f9">技能、工具与 MCP 服务器添加能力</text>
+    <path d="M464 254H488" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M488 247 496 254 488 261" fill="none" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="32" y="294" width="420" height="60" rx="12" fill="#12161c" stroke="#262d37"/>
+    <rect x="508" y="294" width="420" height="60" rx="12" fill="#20253a" stroke="#262d37"/>
+    <text x="52" y="329" font-size="14.5" font-weight="500" fill="#cbd5e1">调试器展示程序做了什么</text>
+    <text x="528" y="329" font-size="14.5" font-weight="650" fill="#f1f5f9">会话轨迹与日志展示智能体做了什么</text>
+    <path d="M464 324H488" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M488 317 496 324 488 331" fill="none" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="32" y="364" width="420" height="60" rx="12" fill="#12161c" stroke="#262d37"/>
+    <rect x="508" y="364" width="420" height="60" rx="12" fill="#20253a" stroke="#262d37"/>
+    <text x="52" y="399" font-size="14.5" font-weight="500" fill="#cbd5e1">开发者编辑每一个文件</text>
+    <text x="528" y="399" font-size="14.5" font-weight="650" fill="#f1f5f9">你来引导、审查并合并</text>
+    <path d="M464 394H488" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M488 387 496 394 488 401" fill="none" stroke="#a5b4fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="458" font-size="12" font-weight="500" fill="#94a3b8">工作单元从一个编辑变成一个任务；验证与审查进入循环内部。</text>
+  </g>
+</svg>

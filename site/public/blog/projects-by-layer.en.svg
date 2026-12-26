@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="566" viewBox="0 0 960 566" role="img" aria-labelledby="title desc">
+  <title id="title">Open-source projects by ADE layer</title>
+  <desc id="desc">A bar chart of projects by ADE layer: 55 Surface, 53 Agent harness, 50 Orchestrator, 46 Skills &amp; methods, 41 Toolkit, 35 Review &amp; quality, 34 Workflow integration, 31 Context &amp; memory, 27 Isolation &amp; runtime, 22 Planning &amp; spec, 19 Observability &amp; cost, 19 Protocols &amp; standards, 14 Evaluation. An entry can count under several layers.</desc>
+  <rect x="1" y="1" width="958" height="564" rx="18" fill="#ffffff" stroke="#e4e8ef"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="32" y="54" font-size="18" font-weight="700" fill="#0f172a">Open-source projects by ADE layer</text>
+    <text x="32" y="78" font-size="12.5" font-weight="500" fill="#64748b">A project can span several layers</text>
+    <text x="928" y="54" font-size="13.5" font-weight="500" fill="#64748b" text-anchor="end">270 projects</text>
+    <text x="32" y="117" font-size="14" font-weight="500" fill="#3f4a5f">Surface</text>
+    <rect x="268" y="104" width="600.0" height="16" rx="5" fill="#4f46e5"/>
+    <text x="878" y="117" font-size="13.5" font-weight="700" fill="#0f172a">55</text>
+    <text x="32" y="151" font-size="14" font-weight="500" fill="#3f4a5f">Agent harness</text>
+    <rect x="268" y="138" width="578.2" height="16" rx="5" fill="#4f46e5"/>
+    <text x="856.1818181818181" y="151" font-size="13.5" font-weight="700" fill="#0f172a">53</text>
+    <text x="32" y="185" font-size="14" font-weight="500" fill="#3f4a5f">Orchestrator</text>
+    <rect x="268" y="172" width="545.5" height="16" rx="5" fill="#4f46e5"/>
+    <text x="823.4545454545454" y="185" font-size="13.5" font-weight="700" fill="#0f172a">50</text>
+    <text x="32" y="219" font-size="14" font-weight="500" fill="#3f4a5f">Skills &amp; methods</text>
+    <rect x="268" y="206" width="501.8" height="16" rx="5" fill="#4f46e5"/>
+    <text x="779.8181818181818" y="219" font-size="13.5" font-weight="700" fill="#0f172a">46</text>
+    <text x="32" y="253" font-size="14" font-weight="500" fill="#3f4a5f">Toolkit</text>
+    <rect x="268" y="240" width="447.3" height="16" rx="5" fill="#4f46e5"/>
+    <text x="725.2727272727273" y="253" font-size="13.5" font-weight="700" fill="#0f172a">41</text>
+    <text x="32" y="287" font-size="14" font-weight="500" fill="#3f4a5f">Review &amp; quality</text>
+    <rect x="268" y="274" width="381.8" height="16" rx="5" fill="#4f46e5"/>
+    <text x="659.8181818181818" y="287" font-size="13.5" font-weight="700" fill="#0f172a">35</text>
+    <text x="32" y="321" font-size="14" font-weight="500" fill="#3f4a5f">Workflow integration</text>
+    <rect x="268" y="308" width="370.9" height="16" rx="5" fill="#4f46e5"/>
+    <text x="648.9090909090909" y="321" font-size="13.5" font-weight="700" fill="#0f172a">34</text>
+    <text x="32" y="355" font-size="14" font-weight="500" fill="#3f4a5f">Context &amp; memory</text>
+    <rect x="268" y="342" width="338.2" height="16" rx="5" fill="#4f46e5"/>
+    <text x="616.1818181818182" y="355" font-size="13.5" font-weight="700" fill="#0f172a">31</text>
+    <text x="32" y="389" font-size="14" font-weight="500" fill="#3f4a5f">Isolation &amp; runtime</text>
+    <rect x="268" y="376" width="294.5" height="16" rx="5" fill="#4f46e5"/>
+    <text x="572.5454545454545" y="389" font-size="13.5" font-weight="700" fill="#0f172a">27</text>
+    <text x="32" y="423" font-size="14" font-weight="500" fill="#3f4a5f">Planning &amp; spec</text>
+    <rect x="268" y="410" width="240.0" height="16" rx="5" fill="#4f46e5"/>
+    <text x="518" y="423" font-size="13.5" font-weight="700" fill="#0f172a">22</text>
+    <text x="32" y="457" font-size="14" font-weight="500" fill="#3f4a5f">Observability &amp; cost</text>
+    <rect x="268" y="444" width="207.3" height="16" rx="5" fill="#4f46e5"/>
+    <text x="485.27272727272725" y="457" font-size="13.5" font-weight="700" fill="#0f172a">19</text>
+    <text x="32" y="491" font-size="14" font-weight="500" fill="#3f4a5f">Protocols &amp; standards</text>
+    <rect x="268" y="478" width="207.3" height="16" rx="5" fill="#4f46e5"/>
+    <text x="485.27272727272725" y="491" font-size="13.5" font-weight="700" fill="#0f172a">19</text>
+    <text x="32" y="525" font-size="14" font-weight="500" fill="#3f4a5f">Evaluation</text>
+    <rect x="268" y="512" width="152.7" height="16" rx="5" fill="#4f46e5"/>
+    <text x="430.72727272727275" y="525" font-size="13.5" font-weight="700" fill="#0f172a">14</text>
+  </g>
+</svg>

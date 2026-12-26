@@ -1,0 +1,160 @@
+name: "Suggest a paper / 推荐论文"
+description: "Propose a research paper on agentic development for the collection. / 向合集推荐一篇论文。"
+title: "[Paper] "
+labels: ["add-paper", "intake"]
+body:
+  - type: input
+    id: arxiv
+    attributes:
+      label: "arXiv link or id / arXiv 链接或编号"
+      description: "The paper's page on arXiv, its id, or a PDF link. / 论文在 arXiv 上的链接或编号。"
+      placeholder: "https://arxiv.org/abs/2405.15793"
+    validations:
+      required: true
+  - type: input
+    id: nickname
+    attributes:
+      label: "Short name / 简称"
+      description: "The name the paper gives its own system or benchmark, such as SWE-agent. Leave empty when it has none. / 论文自己使用的名称；没有就留空。"
+  - type: checkboxes
+    id: facet-dimension
+    attributes:
+      label: "Dimension / 主维度"
+      description: "What an entry itself is — the place of the work (environment), a stage of the software lifecycle (process), or a facility that lets an agent run (component). One value only."
+      options:
+        - label: "Environment · 环境"
+        - label: "Process · 过程"
+        - label: "Component · 构件"
+  - type: checkboxes
+    id: facet-layer
+    attributes:
+      label: "ADE layer / ADE 技术栈层"
+      description: "The part of the agentic development environment a paper mainly studies. The project collection is organized by the same idea."
+      options:
+        - label: "Agent & harness · 智能体与 Harness"
+        - label: "Model & training · 模型与训练"
+        - label: "Context & code intelligence · 上下文与代码智能"
+        - label: "Memory & skills · 记忆与技能"
+        - label: "Environment & execution · 环境与执行"
+        - label: "Feedback & verification · 反馈与验证"
+        - label: "Human-agent collaboration · 人机协作"
+        - label: "Orchestration · 多智能体编排"
+        - label: "Workflow & lifecycle · 工作流与生命周期"
+        - label: "Security & safety · 安全与防护"
+        - label: "Evaluation & measurement · 评测与度量"
+        - label: "Adoption & impact · 采用与影响"
+  - type: checkboxes
+    id: facet-contribution
+    attributes:
+      label: "Contribution / 贡献类型"
+      description: "The kind of contribution a paper makes to agentic development environments. A paper can combine several."
+      options:
+        - label: "Method · 方法"
+        - label: "System · 系统"
+        - label: "Benchmark · 基准"
+        - label: "Empirical study · 实证研究"
+        - label: "Survey · 综述"
+        - label: "Position · 观点"
+  - type: checkboxes
+    id: facet-task
+    attributes:
+      label: "Software task / 软件任务"
+      description: "The software engineering tasks a paper targets."
+      options:
+        - label: "Issue resolution · Issue 解决"
+        - label: "Code generation · 代码生成"
+        - label: "Test generation · 测试生成"
+        - label: "Code review · 代码审查"
+        - label: "Debugging & repair · 调试与修复"
+        - label: "Refactoring & migration · 重构与迁移"
+        - label: "Documentation · 文档"
+        - label: "Project build · 项目构建"
+        - label: "Terminal & operations · 终端与运维"
+        - label: "ML & data engineering · 机器学习与数据工程"
+        - label: "Planning & requirements · 规划与需求"
+        - label: "Task-agnostic · 不针对特定任务"
+  - type: checkboxes
+    id: facet-autonomy
+    attributes:
+      label: "Human role / 人的角色"
+      description: "The part a person plays while the agent works."
+      options:
+        - label: "Autonomous · 自主"
+        - label: "Supervised · 监督"
+        - label: "Interactive · 交互"
+        - label: "No agent run · 未运行智能体"
+  - type: checkboxes
+    id: facet-feedback
+    attributes:
+      label: "Feedback signal / 反馈信号"
+      description: "The signals that guide an agent's work during a run."
+      options:
+        - label: "Tests · 测试"
+        - label: "Execution · 执行结果"
+        - label: "Static checks · 静态检查"
+        - label: "LLM critique · 模型评判"
+        - label: "Human input · 人工输入"
+        - label: "None · 无"
+  - type: checkboxes
+    id: facet-learning
+    attributes:
+      label: "Learning / 学习方式"
+      description: "What, if anything, the system updates as it gains experience."
+      options:
+        - label: "Training-free · 免训练"
+        - label: "Fine-tuned · 微调训练"
+        - label: "Experience accumulation · 经验积累"
+  - type: checkboxes
+    id: facet-scale
+    attributes:
+      label: "Scale of work / 工作规模"
+      description: "The largest unit of software a paper's agents work on."
+      options:
+        - label: "Snippet · 代码片段"
+        - label: "File · 文件"
+        - label: "Repository · 代码仓库"
+        - label: "Project · 完整项目"
+        - label: "System · 系统环境"
+  - type: checkboxes
+    id: facet-evaluation
+    attributes:
+      label: "Evidence / 证据来源"
+      description: "How a paper supports its claims."
+      options:
+        - label: "New benchmark · 新基准"
+        - label: "Public benchmark · 公开基准"
+        - label: "Real-world deployment · 真实部署"
+        - label: "User study · 用户研究"
+        - label: "Repository mining · 仓库挖掘"
+        - label: "Other or none · 其他或无"
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Summary in English / 英文摘要"
+      description: "One or two sentences, up to 900 characters: what the work does and what it found, with the numbers as the authors report them. No praise, no predictions."
+    validations:
+      required: true
+  - type: textarea
+    id: summaryZh
+    attributes:
+      label: "Summary in Chinese / 中文摘要"
+      description: "The same content in Chinese, system names kept in English. Leave empty and a maintainer writes it."
+  - type: input
+    id: code
+    attributes:
+      label: "Official code repository / 官方代码仓库"
+      description: "The HTTPS link to the repository the paper names as its official code, if any. / 论文指明的官方代码仓库链接；没有就留空。"
+      placeholder: "https://github.com/SWE-agent/SWE-agent"
+  - type: input
+    id: venue
+    attributes:
+      label: "Venue / 发表处"
+      description: "Only when the arXiv record states the acceptance, as in ICLR 2024. / 仅当 arXiv 记录写明录用信息时填写，如 ICLR 2024。"
+      placeholder: "ICLR 2024"
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Before you submit / 提交前"
+      options:
+        - label: "I read the paper and checked it against the inclusion criteria in CONTRIBUTING.md. / 我已读过论文，并对照过 CONTRIBUTING.md 的收录标准。"
+          required: true

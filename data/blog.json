@@ -1,0 +1,20 @@
+{
+ "synced": "2026-12-25",
+ "source": "https://skyseraph.github.io",
+ "tags": [
+  "ade"
+ ],
+ "posts": [
+  {
+   "id": "posts/2026/ade",
+   "slug": "ade",
+   "section": "posts",
+   "series": null,
+   "url": "https://skyseraph.github.io/posts/2026/ade/",
+   "title": "当 IDE 降格为 agent 的 I/O 视图：ADE 2026 全景拆解——agent 发起 40% 的 PR、编排层 16 个月死一茬、同模型成本差 5.4 倍",
+   "published": "2026-12-04",
+   "summary": "ADE 是 Warp 造的词、Claude Code 们逼出来的品类。Warp 2025-06 首创术语（四支柱：Code/Agents/Terminal/Drive），思想源头是 Yegge《Revenge of the Junior Developer》（2025-03）；品类定义者 Amp 却刻意不用这个词。",
+   "copyOf": null
+  }
+ ]
+}

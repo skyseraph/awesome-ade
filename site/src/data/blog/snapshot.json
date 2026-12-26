@@ -1,0 +1,152 @@
+{
+ "understanding-ade": {
+  "taken": "2026-12-24",
+  "papers": 568,
+  "projects": 270,
+  "papersByYear": {
+   "2021": 1,
+   "2022": 10,
+   "2023": 41,
+   "2024": 77,
+   "2025": 130,
+   "2026": 309
+  },
+  "papersByLayer": {
+   "Agent & harness": 180,
+   "Model & training": 74,
+   "Context & code intelligence": 72,
+   "Memory & skills": 85,
+   "Environment & execution": 53,
+   "Feedback & verification": 82,
+   "Human-agent collaboration": 71,
+   "Orchestration": 39,
+   "Workflow & lifecycle": 41,
+   "Security & safety": 59,
+   "Evaluation & measurement": 133,
+   "Adoption & impact": 57
+  },
+  "projectsByLayer": {
+   "Agent harness": 53,
+   "Orchestrator": 50,
+   "Surface": 55,
+   "Isolation & runtime": 27,
+   "Context & memory": 31,
+   "Skills & methods": 46,
+   "Planning & spec": 22,
+   "Review & quality": 35,
+   "Workflow integration": 34,
+   "Protocols & standards": 19,
+   "Observability & cost": 19,
+   "Evaluation": 14,
+   "Toolkit": 41
+  },
+  "example": {
+   "id": "2405.15793",
+   "nickname": "SWE-agent",
+   "year": 2024,
+   "facets": {
+    "contribution": [
+     "System"
+    ],
+    "layer": [
+     "Agent & harness",
+     "Environment & execution"
+    ],
+    "task": [
+     "Issue resolution"
+    ],
+    "autonomy": [
+     "Autonomous"
+    ],
+    "feedback": [
+     "Execution"
+    ],
+    "learning": [
+     "Training-free"
+    ],
+    "scale": [
+     "Repository"
+    ],
+    "evaluation": [
+     "Public benchmark"
+    ]
+   },
+   "found": 34
+  }
+ },
+ "landscape-2026": {
+  "taken": "2026-12-24",
+  "papers": 568,
+  "projects": 270,
+  "papersByYear": {
+   "2021": 1,
+   "2022": 10,
+   "2023": 41,
+   "2024": 77,
+   "2025": 130,
+   "2026": 309
+  },
+  "papersByLayer": {
+   "Agent & harness": 180,
+   "Model & training": 74,
+   "Context & code intelligence": 72,
+   "Memory & skills": 85,
+   "Environment & execution": 53,
+   "Feedback & verification": 82,
+   "Human-agent collaboration": 71,
+   "Orchestration": 39,
+   "Workflow & lifecycle": 41,
+   "Security & safety": 59,
+   "Evaluation & measurement": 133,
+   "Adoption & impact": 57
+  },
+  "projectsByLayer": {
+   "Agent harness": 53,
+   "Orchestrator": 50,
+   "Surface": 55,
+   "Isolation & runtime": 27,
+   "Context & memory": 31,
+   "Skills & methods": 46,
+   "Planning & spec": 22,
+   "Review & quality": 35,
+   "Workflow integration": 34,
+   "Protocols & standards": 19,
+   "Observability & cost": 19,
+   "Evaluation": 14,
+   "Toolkit": 41
+  },
+  "example": {
+   "id": "2405.15793",
+   "nickname": "SWE-agent",
+   "year": 2024,
+   "facets": {
+    "contribution": [
+     "System"
+    ],
+    "layer": [
+     "Agent & harness",
+     "Environment & execution"
+    ],
+    "task": [
+     "Issue resolution"
+    ],
+    "autonomy": [
+     "Autonomous"
+    ],
+    "feedback": [
+     "Execution"
+    ],
+    "learning": [
+     "Training-free"
+    ],
+    "scale": [
+     "Repository"
+    ],
+    "evaluation": [
+     "Public benchmark"
+    ]
+   },
+   "found": 34
+  }
+ }
+}

@@ -1,0 +1,142 @@
+name: "Suggest a project / 推荐开源项目"
+description: "Propose an open-source project for coding agents. / 向合集推荐一个面向编程智能体的开源项目。"
+title: "[Project] "
+labels: ["add-project", "intake"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: "GitHub repository / GitHub 仓库"
+      description: "The repository's link or its owner/name. It must be public, have source code, and not be archived. / 仓库链接或 owner/name；须公开、有源码、未归档。"
+      placeholder: "https://github.com/SWE-agent/SWE-agent"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: "Project name / 项目名称"
+      description: "How the project calls itself; the repository's name is used when left empty. / 项目自己的名字；留空则用仓库名。"
+  - type: checkboxes
+    id: facet-dimension
+    attributes:
+      label: "Dimension / 主维度"
+      description: "What an entry itself is — the place of the work (environment), a stage of the software lifecycle (process), or a facility that lets an agent run (component). One value only."
+      options:
+        - label: "Environment · 环境"
+        - label: "Process · 过程"
+        - label: "Component · 构件"
+  - type: checkboxes
+    id: facet-layer
+    attributes:
+      label: "ADE layer / ADE 技术栈层"
+      description: "The layer of the agentic development environment a project occupies. A project can span several."
+      options:
+        - label: "Agent harness · 智能体 Harness"
+        - label: "Orchestrator · 编排器"
+        - label: "Surface · 交互界面"
+        - label: "Isolation & runtime · 隔离与运行时"
+        - label: "Context & memory · 上下文与记忆"
+        - label: "Skills & methods · 技能与方法"
+        - label: "Planning & spec · 规划与规格"
+        - label: "Review & quality · 审查与质量"
+        - label: "Workflow integration · 工作流集成"
+        - label: "Protocols & standards · 协议与标准"
+        - label: "Observability & cost · 可观测性与成本"
+        - label: "Evaluation · 评测"
+        - label: "Toolkit · 工具与扩展"
+  - type: checkboxes
+    id: facet-package
+    attributes:
+      label: "Packaging / 产品形态"
+      description: "How a project is delivered and used."
+      options:
+        - label: "CLI · 命令行"
+        - label: "TUI · 终端界面"
+        - label: "Desktop app · 桌面应用"
+        - label: "Web UI · 网页界面"
+        - label: "Mobile app · 移动应用"
+        - label: "IDE or editor · IDE 或编辑器"
+        - label: "Editor extension · 编辑器插件"
+        - label: "Library or SDK · 库或 SDK"
+        - label: "Server or daemon · 服务或守护进程"
+        - label: "Integration · 集成"
+  - type: checkboxes
+    id: facet-agents
+    attributes:
+      label: "Agents / 智能体"
+      description: "The coding agents a project works with. A harness is labeled only when its own agent is one of the options."
+      options:
+        - label: "Agent-agnostic · 智能体无关"
+        - label: "Claude Code"
+        - label: "Codex"
+        - label: "Gemini CLI"
+        - label: "OpenCode"
+        - label: "GitHub Copilot"
+        - label: "Aider"
+        - label: "Goose"
+        - label: "Pi"
+        - label: "Cursor"
+        - label: "Factory Droid"
+  - type: checkboxes
+    id: facet-models
+    attributes:
+      label: "Model access / 模型接入"
+      description: "How a project reaches the language models behind its agents."
+      options:
+        - label: "BYO API key · 自带 API Key"
+        - label: "Local models · 本地模型"
+        - label: "Subscription login · 订阅登录"
+        - label: "First-party model · 自有模型"
+  - type: checkboxes
+    id: facet-isolation
+    attributes:
+      label: "Isolation / 隔离方式"
+      description: "How a project keeps concurrent agents from stepping on each other."
+      options:
+        - label: "Single session · 单会话"
+        - label: "Git worktree · Git Worktree"
+        - label: "Container · 容器"
+        - label: "MicroVM or VM · MicroVM 或虚拟机"
+        - label: "OS sandbox · 系统级沙箱"
+        - label: "Remote machine · 远程机器"
+  - type: checkboxes
+    id: facet-runs
+    attributes:
+      label: "Runs where / 运行位置"
+      description: "Where a project's agents execute."
+      options:
+        - label: "Local · 本地"
+        - label: "Self-hosted · 自托管"
+        - label: "Cloud service · 云服务"
+        - label: "Remote control · 远程控制"
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Summary in English / 英文摘要"
+      description: "One or two sentences, up to 900 characters: what the work does and what it found, with the numbers as the authors report them. No praise, no predictions."
+    validations:
+      required: true
+  - type: textarea
+    id: summaryZh
+    attributes:
+      label: "Summary in Chinese / 中文摘要"
+      description: "The same content in Chinese, system names kept in English. Leave empty and a maintainer writes it."
+  - type: input
+    id: docs
+    attributes:
+      label: "Documentation / 文档链接"
+      description: "An HTTPS link to the documentation. Leave empty to use the repository's homepage. / 文档的 HTTPS 链接；留空则用仓库主页。"
+      placeholder: "https://docs.example.com"
+  - type: input
+    id: paper
+    attributes:
+      label: "Linked paper / 关联论文"
+      description: "The arXiv id of a paper already in the collection whose official code this repository is. / 该仓库是其官方代码的论文编号；论文须已在合集中。"
+      placeholder: "2405.15793"
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Before you submit / 提交前"
+      options:
+        - label: "I read the project and checked it against the inclusion criteria in CONTRIBUTING.md. / 我已读过项目 README，并对照过 CONTRIBUTING.md 的收录标准。"
+          required: true

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="624" viewBox="0 0 960 624" role="img" aria-labelledby="title desc">
+  <title id="title">ADE 技术栈</title>
+  <desc id="desc">自下而上依次是环境、模型、上下文与记忆、智能体与 Harness、编排与工作流、人机协作六层；反馈从环境回流到智能体循环；安全、评测与采用贯穿所有层。</desc>
+  <rect x="1" y="1" width="958" height="622" rx="18" fill="#ffffff" stroke="#e4e8ef"/>
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', -apple-system, sans-serif">
+    <text x="196" y="62" font-size="13.5" font-weight="650" fill="#64748b">技术栈：自下而上</text>
+    <text x="764" y="62" font-size="13.5" font-weight="650" fill="#64748b">贯穿所有层</text>
+    <rect x="196" y="88" width="548" height="72" rx="12" fill="#f3f3ff" stroke="#e4e8ef"/>
+    <rect x="196" y="88" width="5" height="72" rx="2.5" fill="#b45309"/>
+    <text x="218" y="118" font-size="17" font-weight="700" fill="#3730a3">人机协作</text>
+    <text x="218" y="143" font-size="13.5" font-weight="500" fill="#3f4a5f">开发者引导、审查并合并结果</text>
+    <rect x="196" y="170" width="548" height="72" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="196" y="170" width="5" height="72" rx="2.5" fill="#4f46e5"/>
+    <text x="218" y="200" font-size="17" font-weight="700" fill="#3730a3">多智能体编排 · 工作流与生命周期</text>
+    <text x="218" y="225" font-size="13.5" font-weight="500" fill="#3f4a5f">规格、任务、分支与 pull request；多个智能体并行</text>
+    <rect x="196" y="252" width="548" height="72" rx="12" fill="#e9e9ff" stroke="#e4e8ef"/>
+    <rect x="196" y="252" width="5" height="72" rx="2.5" fill="#4f46e5"/>
+    <text x="218" y="282" font-size="17" font-weight="700" fill="#3730a3">智能体与 Harness</text>
+    <text x="218" y="307" font-size="13.5" font-weight="500" fill="#3f4a5f">读取上下文、调用工具并决定下一步</text>
+    <rect x="196" y="334" width="548" height="72" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="196" y="334" width="5" height="72" rx="2.5" fill="#4f46e5"/>
+    <text x="218" y="364" font-size="17" font-weight="700" fill="#3730a3">上下文与代码智能 · 记忆与技能</text>
+    <text x="218" y="389" font-size="13.5" font-weight="500" fill="#3f4a5f">检索、代码库图谱、记忆与可复用技能</text>
+    <rect x="196" y="416" width="548" height="72" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="196" y="416" width="5" height="72" rx="2.5" fill="#4f46e5"/>
+    <text x="218" y="446" font-size="17" font-weight="700" fill="#3730a3">模型与训练</text>
+    <text x="218" y="471" font-size="13.5" font-weight="500" fill="#3f4a5f">循环背后的模型，以及让它适应仓库级工作的训练</text>
+    <rect x="196" y="498" width="548" height="72" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="196" y="498" width="5" height="72" rx="2.5" fill="#4f46e5"/>
+    <text x="218" y="528" font-size="17" font-weight="700" fill="#3730a3">环境与执行</text>
+    <text x="218" y="553" font-size="13.5" font-weight="500" fill="#3f4a5f">沙箱、终端、文件系统与 git：动作真正发生的地方</text>
+    <path d="M196 534H44V288H186" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M179 281 186 288 179 295" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="392" font-size="14" font-weight="700" fill="#3730a3">反馈与验证</text>
+    <text x="56" y="436" font-size="12" font-weight="500" fill="#64748b">测试、构建、</text>
+    <text x="56" y="453" font-size="12" font-weight="500" fill="#64748b">审查结果与执行</text>
+    <text x="56" y="470" font-size="12" font-weight="500" fill="#64748b">输出回流到循环</text>
+    <rect x="764" y="88" width="164" height="152" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="764" y="88" width="5" height="152" rx="2.5" fill="#be123c"/>
+    <text x="782" y="118" font-size="15" font-weight="700" fill="#0f172a">安全与防护</text>
+    <text x="782" y="148" font-size="12" font-weight="500" fill="#64748b">提示注入、危险</text>
+    <text x="782" y="165" font-size="12" font-weight="500" fill="#64748b">操作、密钥泄露</text>
+    <rect x="764" y="250" width="164" height="152" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="764" y="250" width="5" height="152" rx="2.5" fill="#1d4ed8"/>
+    <text x="782" y="280" font-size="15" font-weight="700" fill="#0f172a">评测与度量</text>
+    <text x="782" y="310" font-size="12" font-weight="500" fill="#64748b">基准测试、Harness</text>
+    <text x="782" y="327" font-size="12" font-weight="500" fill="#64748b">对比与成本</text>
+    <rect x="764" y="412" width="164" height="158" rx="12" fill="#f7f8fc" stroke="#e4e8ef"/>
+    <rect x="764" y="412" width="5" height="158" rx="2.5" fill="#0f766e"/>
+    <text x="782" y="442" font-size="15" font-weight="700" fill="#0f172a">采用与影响</text>
+    <text x="782" y="472" font-size="12" font-weight="500" fill="#64748b">团队如何使用智能</text>
+    <text x="782" y="489" font-size="12" font-weight="500" fill="#64748b">体，工作有何改变</text>
+    <text x="32" y="606" font-size="12" font-weight="500" fill="#64748b">层名与本合集通用的「ADE 技术栈层」标签一致。</text>
+  </g>
+</svg>
