@@ -11676,5 +11676,47 @@
    "runs": []
   },
   "docs": ""
+ },
+ {
+  "id": "clickhouse-loom",
+  "repo": "ClickHouse/loom",
+  "name": "ClickHouse Loom",
+  "added": "2026-12-28",
+  "summary": "ClickHouse Loom (Apache-2.0) is a self-hosted server that gives coding agents persistent memory linked to code, a code index and document search, stored in ClickHouse. It indexes the committed trunk of each repository added (definitions, callers, change impact), and a lesson or doc section that names a function or file is linked to that definition: after a later indexed commit it reads moved, changed or missing, while an uncommitted edit changes no link. Agents reach it over MCP, HTTP and SDKs, and `loom install` wires Claude Code, Codex, Cursor, Gemini CLI, OpenCode and other clients. A team deployment gives each agent a token scoped to namespaces; one person can run it on a laptop in single-user mode. The README reports file localization of 96.4% with Loom against 91.4% without (Claude Code on the ClickHouse codebase, 36 questions, 10 paired runs).",
+  "summaryZh": "ClickHouse Loom（Apache-2.0）是一个自托管服务器，为编程智能体提供与代码关联的持久记忆、代码索引和文档搜索，数据存储在 ClickHouse 中。它为所添加的每个仓库的已提交主干建立索引（定义、调用方、变更影响）；提到某个函数或文件的经验或文档章节会关联到该定义，在之后的索引提交中被标记为 moved、changed 或 missing，而未提交的修改不会改变关联。智能体可通过 MCP、HTTP 和 SDK 访问它，`loom install` 可配置 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等客户端。团队部署为每个智能体发放限定命名空间的 token；单人可在笔记本上以单用户模式运行。README 报告的文件定位准确率为使用 Loom 时 96.4%、不使用时 91.4%（在 ClickHouse 代码库上使用 Claude Code，36 个问题，10 次配对运行）。",
+  "facets": {
+   "dimension": [
+    "Component"
+   ],
+   "layer": [
+    "Context & memory"
+   ],
+   "package": [
+    "Server or daemon",
+    "CLI",
+    "Library or SDK",
+    "Integration",
+    "Web UI"
+   ],
+   "agents": [
+    "Agent-agnostic",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "GitHub Copilot"
+   ],
+   "models": [
+    "BYO API key",
+    "Local models"
+   ],
+   "isolation": [],
+   "runs": [
+    "Local",
+    "Self-hosted"
+   ]
+  },
+  "docs": "https://loom.clickhouse.com/docs"
  }
 ]

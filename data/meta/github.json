@@ -8777,6 +8777,43 @@
     "tag": "engine-v0.1.57",
     "published": "2026-12-27"
    }
+  },
+  "ClickHouse/loom": {
+   "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+   "stars": 406,
+   "forks": 100,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "topics": [
+    "agent-memory",
+    "agentic-memory",
+    "ai-memory",
+    "claude-code",
+    "claude-code-plugin",
+    "clickhouse",
+    "code-intelligence",
+    "code-search",
+    "codex",
+    "codex-plugin",
+    "coding-agents",
+    "context-engineering",
+    "document-search",
+    "gemini-cli-extension",
+    "knowledge-base",
+    "long-term-memory",
+    "mcp",
+    "mcp-server",
+    "multi-agent",
+    "self-hosted"
+   ],
+   "created": "2026-10-08",
+   "pushed": "2026-12-28",
+   "homepage": "https://loom.clickhouse.com/docs",
+   "archived": false,
+   "release": {
+    "tag": "v1.4.2",
+    "published": "2026-12-03"
+   }
   }
  }
 }
