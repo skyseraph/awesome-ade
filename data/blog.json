@@ -1,10 +1,21 @@
 {
- "synced": "2026-12-25",
+ "synced": "2026-12-28",
  "source": "https://skyseraph.github.io",
  "tags": [
   "ade"
  ],
  "posts": [
+  {
+   "id": "posts/2026/awesome-ade",
+   "slug": "awesome-ade",
+   "section": "posts",
+   "series": null,
+   "url": "https://skyseraph.github.io/posts/2026/awesome-ade/",
+   "title": "568 篇论文、347 个开源项目：我做了一份智能体开发环境（ADE）全景合集",
+   "published": "2026-12-27",
+   "summary": "2024 年，SWE-agent 把大模型称作一种需要专属接口的新终端用户；到 2026 年，Warp 自称从终端诞生的智能体开发环境，Cursor 和 Claude Code 已经是很多人每天开工的地方，Orca、T3-Code 这类多智能体工作台一茬茬冒出来。",
+   "copyOf": null
+  },
   {
    "id": "posts/2026/ade",
    "slug": "ade",
