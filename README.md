@@ -22,7 +22,7 @@ Awesome ADE collects **research papers and open-source projects for Agentic Deve
 
 <!-- BEGIN GENERATED COUNTS -->
 
-**568 research papers · 347 open-source projects**
+**568 research papers · 348 open-source projects**
 
 <!-- END GENERATED COUNTS -->
 
@@ -1468,6 +1468,7 @@ What the agent knows: codebase indexing and retrieval, memory systems, and docum
 | [cli](https://github.com/entireio/cli) | CLI, Server or daemon | MIT |
 | [kungfu](https://github.com/kungfu-systems/kungfu) | CLI, TUI, Web UI | Apache-2.0 |
 | [RPG-ZeroRepo](https://github.com/microsoft/RPG-ZeroRepo) | Integration, CLI, Library or SDK | MIT |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | Server or daemon, CLI, Library or SDK, Integration, Web UI | Apache-2.0 |
 | [Tempest](https://github.com/tempestai-dev/tempest) | Desktop app | Apache-2.0 |
 | [ClaudeClaw](https://github.com/sbusso/claudeclaw) | Integration | MIT |
 
