@@ -22,7 +22,7 @@ Awesome ADE collects **research papers and open-source projects for Agentic Deve
 
 <!-- BEGIN GENERATED COUNTS -->
 
-**568 research papers · 348 open-source projects**
+**568 research papers · 349 open-source projects**
 
 <!-- END GENERATED COUNTS -->
 
@@ -1142,8 +1142,8 @@ The agent loop itself: model calls, tools, permissions, session state, and the c
 | [coder](https://github.com/coder/coder) | Server or daemon | AGPL-3.0 |
 | [DeepCode](https://github.com/HKUDS/DeepCode) | CLI, Library or SDK | MIT |
 | [plandex](https://github.com/plandex-ai/plandex) | CLI, TUI, Server or daemon | MIT |
-| [freebuff](https://github.com/CodebuffAI/freebuff) | Desktop app, CLI, Web UI, Mobile app | Apache-2.0 |
 | [FreeHand](https://github.com/microsoft/FreeHand) | CLI | MIT |
+| [freebuff](https://github.com/CodebuffAI/freebuff) | Desktop app, CLI, Web UI, Mobile app | Apache-2.0 |
 | [MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) | CLI, Desktop app | MIT |
 | [trae-agent](https://github.com/bytedance/trae-agent) | CLI | MIT |
 | [omnigent](https://github.com/omnigent-ai/omnigent) | Web UI, Server or daemon, Desktop app, CLI | Apache-2.0 |
@@ -1164,8 +1164,8 @@ The agent loop itself: model calls, tools, permissions, session state, and the c
 | [stagewise](https://github.com/stagewise-io/stagewise) | Desktop app | AGPL-3.0 |
 | [Cloudflare Agents](https://github.com/cloudflare/agents) | Library or SDK | MIT |
 | [mistral-vibe](https://github.com/mistralai/mistral-vibe) | CLI, TUI | Apache-2.0 |
-| [vibesdk](https://github.com/cloudflare/vibesdk) | Library or SDK, Web UI | MIT |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop app | MIT |
+| [vibesdk](https://github.com/cloudflare/vibesdk) | Library or SDK, Web UI | MIT |
 | [iflow-cli](https://github.com/iflow-ai/iflow-cli) | CLI | Not specified |
 | [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Library or SDK | Apache-2.0 |
 | [gptme](https://github.com/gptme/gptme) | CLI, TUI | MIT |
@@ -1184,8 +1184,8 @@ Runs and coordinates many agent sessions: queues, fan-out across worktrees, flee
 | [orca](https://github.com/stablyai/orca) | Desktop app, Mobile app, CLI | MIT |
 | [t3code](https://github.com/pingdotgg/t3code) | Desktop app, Mobile app, Web UI | MIT |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Web UI, Server or daemon, CLI | MIT |
-| [ruflo](https://github.com/ruvnet/ruflo) | CLI, TUI | MIT |
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Mobile app, Desktop app | AGPL-3.0 |
+| [ruflo](https://github.com/ruvnet/ruflo) | CLI, TUI | MIT |
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | CLI, Library or SDK | MIT |
 | [multica](https://github.com/multica-ai/multica) | Web UI, Server or daemon, Desktop app | Not specified |
 | [herdr](https://github.com/herdrdev/herdr) | TUI, Server or daemon, CLI | Apache-2.0 |
@@ -1196,8 +1196,8 @@ Runs and coordinates many agent sessions: queues, fan-out across worktrees, flee
 | [ChatDev](https://github.com/OpenBMB/ChatDev) | CLI, Web UI | Apache-2.0 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Library or SDK | MIT |
 | [Mastra](https://github.com/mastra-ai/mastra) | Library or SDK, Server or daemon | Not specified |
-| [vibe-kanban](https://github.com/BloopAI/vibe-kanban) | Web UI, Server or daemon | Apache-2.0 |
 | [paseo](https://github.com/getpaseo/paseo) | Desktop app, Mobile app, Web UI, CLI | Not specified |
+| [vibe-kanban](https://github.com/BloopAI/vibe-kanban) | Web UI, Server or daemon | Apache-2.0 |
 | [symphony](https://github.com/openai/symphony) | Server or daemon | Apache-2.0 |
 | [void](https://github.com/voideditor/void) | Desktop app | MIT |
 | [Happy](https://github.com/slopus/happy) | Mobile app, CLI, Web UI, Server or daemon | MIT |
@@ -1216,8 +1216,8 @@ Runs and coordinates many agent sessions: queues, fan-out across worktrees, flee
 | [VoltAgent](https://github.com/VoltAgent/voltagent) | Library or SDK | MIT |
 | [sandcastle](https://github.com/mattpocock/sandcastle) | Library or SDK, CLI | MIT |
 | [openrig](https://github.com/mvschwarz/openrig) | CLI, Server or daemon, Web UI, TUI | Apache-2.0 |
-| [atlas](https://github.com/tryatlas/atlas) | Desktop app, CLI | Apache-2.0 |
 | [claude-squad](https://github.com/smtg-ai/claude-squad) | TUI | AGPL-3.0 |
+| [atlas](https://github.com/tryatlas/atlas) | Desktop app, CLI | Apache-2.0 |
 | [ccpm](https://github.com/automazeio/ccpm) | Integration | MIT |
 | [yao](https://github.com/YaoApp/yao) | Desktop app, Mobile app, Web UI, Server or daemon | Not specified |
 | [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | CLI, Server or daemon | MIT |
@@ -1229,14 +1229,14 @@ Runs and coordinates many agent sessions: queues, fan-out across worktrees, flee
 | [emdash](https://github.com/generalaction/emdash) | Desktop app | Apache-2.0 |
 | [hapi](https://github.com/tiann/hapi) | Web UI, Mobile app, CLI, Server or daemon | AGPL-3.0 |
 | [switch](https://github.com/sandbox-quantum/switch) | Server or daemon, Web UI | Not specified |
-| [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | TUI, Web UI | MIT |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop app | MIT |
+| [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | TUI, Web UI | MIT |
 | [codeg](https://github.com/spacering-net/codeg) | Desktop app, Server or daemon, Web UI | Apache-2.0 |
+| [codex-host](https://github.com/BytePioneer-AI/codex-host) | Desktop app | LGPL-3.0 |
 | [monocode](https://github.com/hardbeat920/monocode) | Desktop app, Mobile app | MIT |
 | [kungfu](https://github.com/kungfu-systems/kungfu) | CLI, TUI, Web UI | Apache-2.0 |
-| [codex-host](https://github.com/BytePioneer-AI/codex-host) | Desktop app | LGPL-3.0 |
-| [CodexMonitor](https://github.com/Dimillian/CodexMonitor) | Desktop app | MIT |
 | [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | Desktop app, Mobile app, Web UI, CLI | Apache-2.0 |
+| [CodexMonitor](https://github.com/Dimillian/CodexMonitor) | Desktop app | MIT |
 | [background-agents](https://github.com/open-inspect/background-agents) | Web UI, Server or daemon | MIT |
 | [Omnara](https://github.com/omnara-ai/omnara) | Server or daemon, Web UI, CLI, Library or SDK | Apache-2.0 |
 | [Automaker](https://github.com/AutoMaker-Org/automaker) | Desktop app, Web UI, Server or daemon | Not specified |
@@ -1249,8 +1249,8 @@ Runs and coordinates many agent sessions: queues, fan-out across worktrees, flee
 | [CLI Agent Orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | CLI, TUI, Web UI, Server or daemon | Apache-2.0 |
 | [dmux](https://github.com/standardagents/dmux) | TUI, CLI | MIT |
 | [Gas City](https://github.com/gastownhall/gascity) | CLI, Web UI, Server or daemon, Library or SDK | MIT |
-| [kimaki](https://github.com/remorses/kimaki) | Server or daemon | MIT |
 | [Agent Deck](https://github.com/asheshgoplani/agent-deck) | TUI, CLI, Web UI | MIT |
+| [kimaki](https://github.com/remorses/kimaki) | Server or daemon | MIT |
 | [CCManager](https://github.com/kbwo/ccmanager) | TUI, CLI | MIT |
 | [Parallel Code](https://github.com/johannesjo/parallel-code) | Desktop app, Mobile app | MIT |
 | [takopi](https://github.com/banteg/takopi) | CLI, Integration | MIT |
@@ -1292,9 +1292,9 @@ Where a person watches and steers: desktop, web, mobile, and terminal clients fo
 | [Cua](https://github.com/trycua/cua) | CLI, Library or SDK, Server or daemon, Desktop app | MIT |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | Desktop app, Web UI | Apache-2.0 |
 | [nanoclaw](https://github.com/nanocoai/nanoclaw) | Server or daemon | MIT |
+| [paseo](https://github.com/getpaseo/paseo) | Desktop app, Mobile app, Web UI, CLI | Not specified |
 | [cmux](https://github.com/manaflow-ai/cmux) | Desktop app | Not specified |
 | [vibe-kanban](https://github.com/BloopAI/vibe-kanban) | Web UI, Server or daemon | Apache-2.0 |
-| [paseo](https://github.com/getpaseo/paseo) | Desktop app, Mobile app, Web UI, CLI | Not specified |
 | [onlook](https://github.com/onlook-dev/onlook) | Desktop app, IDE or editor | Apache-2.0 |
 | [void](https://github.com/voideditor/void) | Desktop app | MIT |
 | [Happy](https://github.com/slopus/happy) | Mobile app, CLI, Web UI, Server or daemon | MIT |
@@ -1328,21 +1328,21 @@ Where a person watches and steers: desktop, web, mobile, and terminal clients fo
 | [emdash](https://github.com/generalaction/emdash) | Desktop app | Apache-2.0 |
 | [Kun](https://github.com/KunAgent/Kun) | Desktop app | Not specified |
 | [hapi](https://github.com/tiann/hapi) | Web UI, Mobile app, CLI, Server or daemon | AGPL-3.0 |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop app | MIT |
 | [vibesdk](https://github.com/cloudflare/vibesdk) | Library or SDK, Web UI | MIT |
 | [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | TUI, Web UI | MIT |
-| [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop app | MIT |
 | [omnirush-gui](https://github.com/omnirush-ai/omnirush-gui) | Desktop app | Not specified |
 | [codeg](https://github.com/spacering-net/codeg) | Desktop app, Server or daemon, Web UI | Apache-2.0 |
+| [codex-host](https://github.com/BytePioneer-AI/codex-host) | Desktop app | LGPL-3.0 |
 | [VibeTunnel](https://github.com/amantus-ai/vibetunnel) | Desktop app, Web UI, CLI, Server or daemon | MIT |
 | [monocode](https://github.com/hardbeat920/monocode) | Desktop app, Mobile app | MIT |
-| [codex-host](https://github.com/BytePioneer-AI/codex-host) | Desktop app | LGPL-3.0 |
-| [CodexMonitor](https://github.com/Dimillian/CodexMonitor) | Desktop app | MIT |
 | [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | Desktop app, Mobile app, Web UI, CLI | Apache-2.0 |
+| [CodexMonitor](https://github.com/Dimillian/CodexMonitor) | Desktop app | MIT |
 | [pebrel](https://github.com/Kuddev/pebrel) | Desktop app, Mobile app | GPL-3.0 |
+| [Kettu](https://github.com/KettuAI/Kettu) | Desktop app | AGPL-3.0 |
 | [Omnara](https://github.com/omnara-ai/omnara) | Server or daemon, Web UI, CLI, Library or SDK | Apache-2.0 |
 | [Automaker](https://github.com/AutoMaker-Org/automaker) | Desktop app, Web UI, Server or daemon | Not specified |
 | [Crystal](https://github.com/stravu/crystal) | Desktop app | MIT |
-| [Kettu](https://github.com/KettuAI/Kettu) | Desktop app | AGPL-3.0 |
 | [happier](https://github.com/happier-dev/happier) | Desktop app, Web UI, Mobile app, CLI, Server or daemon | MIT |
 | [Sheprd](https://github.com/sheprd-labs/sheprd) | Desktop app, Mobile app, CLI | Apache-2.0 |
 | [ralph-tui](https://github.com/subsy/ralph-tui) | TUI, CLI | MIT |
@@ -1353,9 +1353,9 @@ Where a person watches and steers: desktop, web, mobile, and terminal clients fo
 | [dmux](https://github.com/standardagents/dmux) | TUI, CLI | MIT |
 | [Gas City](https://github.com/gastownhall/gascity) | CLI, Web UI, Server or daemon, Library or SDK | MIT |
 | [pi-gui](https://github.com/minghinmatthewlam/pi-gui) | Desktop app | MIT |
-| [kimaki](https://github.com/remorses/kimaki) | Server or daemon | MIT |
-| [Agent Deck](https://github.com/asheshgoplani/agent-deck) | TUI, CLI, Web UI | MIT |
 | [Crit](https://github.com/tomasz-tomczyk/crit) | CLI, Web UI, Integration | MIT |
+| [Agent Deck](https://github.com/asheshgoplani/agent-deck) | TUI, CLI, Web UI | MIT |
+| [kimaki](https://github.com/remorses/kimaki) | Server or daemon | MIT |
 | [CCManager](https://github.com/kbwo/ccmanager) | TUI, CLI | MIT |
 | [antigem](https://github.com/antigem/antigem) | Mobile app, IDE or editor | GPL-3.0 |
 | [Parallel Code](https://github.com/johannesjo/parallel-code) | Desktop app, Mobile app | MIT |
@@ -1393,8 +1393,8 @@ Keeps agents apart and gives them somewhere to run: worktree managers, container
 | [worktrunk](https://github.com/max-sixty/worktrunk) | CLI | Apache-2.0 |
 | [sandcastle](https://github.com/mattpocock/sandcastle) | Library or SDK, CLI | MIT |
 | [microsandbox](https://github.com/superradcompany/microsandbox) | CLI, Library or SDK, Server or daemon | Apache-2.0 |
-| [flue](https://github.com/withastro/flue) | Library or SDK, CLI | Apache-2.0 |
 | [Sandbox Runtime](https://github.com/anthropics/sandbox-runtime) | CLI, Library or SDK | Apache-2.0 |
+| [flue](https://github.com/withastro/flue) | Library or SDK, CLI | Apache-2.0 |
 | [Steel](https://github.com/steel-dev/steel-browser) | Server or daemon, Web UI | Apache-2.0 |
 | [smolvm](https://github.com/smol-machines/smolvm) | CLI, Library or SDK | Apache-2.0 |
 | [TrueForge](https://github.com/truefoundry/trueforge) | Web UI, Server or daemon, Library or SDK | MIT |
@@ -1512,9 +1512,9 @@ Skill libraries, methodologies, and system prompts that tell coding agents how t
 | [gsd-core](https://github.com/open-gsd/gsd-core) | CLI, Integration | MIT |
 | [loop-engineering](https://github.com/cobusgreyling/loop-engineering) | CLI, Integration | MIT |
 | [openskills](https://github.com/numman-ali/openskills) | CLI | Not specified |
+| [pstack](https://github.com/backnotprop/pstack) | Integration | MIT |
 | [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) | CLI, Integration | MIT |
 | [claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase) | Integration | MIT |
-| [pstack](https://github.com/backnotprop/pstack) | Integration | MIT |
 | [skills](https://github.com/trailofbits/skills) | Integration | CC-BY-SA-4.0 |
 | [superpowers-zh](https://github.com/jnMetaCode/superpowers-zh) | Integration | MIT |
 | [ccpm](https://github.com/automazeio/ccpm) | Integration | MIT |
@@ -1527,8 +1527,8 @@ Skill libraries, methodologies, and system prompts that tell coding agents how t
 | [dev-browser](https://github.com/SawyerHood/dev-browser) | Integration | MIT |
 | [agent-os](https://github.com/buildermethods/agent-os) | Integration | MIT |
 | [conductor](https://github.com/gemini-cli-extensions/conductor) | Integration | Apache-2.0 |
-| [cc-sdd](https://github.com/gotalab/cc-sdd) | Integration | MIT |
 | [skills](https://github.com/cloudflare/skills) | Integration | Apache-2.0 |
+| [cc-sdd](https://github.com/gotalab/cc-sdd) | Integration | MIT |
 | [vibium](https://github.com/VibiumDev/vibium) | CLI, Server or daemon, Library or SDK | Apache-2.0 |
 | [Sculptor](https://github.com/imbue-ai/sculptor) | Desktop app | MIT |
 
@@ -1626,6 +1626,7 @@ Reviews agent output and gates what ships: review agents, QA loops, security aud
 | [LoopTroop](https://github.com/looptroop-ai/LoopTroop) | Web UI, Server or daemon, CLI | MIT |
 | [ccswarm](https://github.com/nwiizo/ccswarm) | CLI | MIT |
 | [Superagent](https://github.com/pungme/superagent-desktop) | Desktop app, Mobile app | MIT |
+| [Mergestorm MCP](https://github.com/marginsystems/mergestorm-mcp) | Server or daemon, Integration | MIT |
 
 ### Workflow integration
 
@@ -1636,8 +1637,8 @@ Connects agents to issue trackers, pull requests, CI, and chat platforms.
 | [orca](https://github.com/stablyai/orca) | Desktop app, Mobile app, CLI | MIT |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Integration | MIT |
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Mobile app, Desktop app | AGPL-3.0 |
-| [open-code-review](https://github.com/alibaba/open-code-review) | CLI, Integration | Apache-2.0 |
 | [multica](https://github.com/multica-ai/multica) | Web UI, Server or daemon, Desktop app | Not specified |
+| [open-code-review](https://github.com/alibaba/open-code-review) | CLI, Integration | Apache-2.0 |
 | [Agno](https://github.com/agno-agi/agno) | Library or SDK, Server or daemon | Apache-2.0 |
 | [github-mcp-server](https://github.com/github/github-mcp-server) | Server or daemon | MIT |
 | [beads](https://github.com/gastownhall/beads) | CLI | MIT |
@@ -1677,6 +1678,7 @@ Connects agents to issue trackers, pull requests, CI, and chat platforms.
 | [Remote SWE Agents](https://github.com/aws-samples/remote-swe-agents) | Web UI, Server or daemon, Integration | Other |
 | [ClaudeClaw](https://github.com/sbusso/claudeclaw) | Integration | MIT |
 | [ccswarm](https://github.com/nwiizo/ccswarm) | CLI | MIT |
+| [Mergestorm MCP](https://github.com/marginsystems/mergestorm-mcp) | Server or daemon, Integration | MIT |
 
 ### Protocols & standards
 
@@ -1808,8 +1810,8 @@ Plugins, hooks, configuration managers, proxies, and utilities that extend or tu
 | [pxpipe](https://github.com/teamchong/pxpipe) | Server or daemon | MIT |
 | [react-grab](https://github.com/aidenybai/react-grab) | CLI, Integration | MIT |
 | [Manifest](https://github.com/mnfst/llm-gateway) | Server or daemon, Web UI | MIT |
-| [agent-skills](https://github.com/tech-leads-club/agent-skills) | Integration, Server or daemon | Not specified |
 | [magic-mcp](https://github.com/21st-dev/magic-mcp) | Server or daemon | ISC |
+| [agent-skills](https://github.com/tech-leads-club/agent-skills) | Integration, Server or daemon | Not specified |
 | [cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | Server or daemon, Integration | MIT |
 | [dev-browser](https://github.com/SawyerHood/dev-browser) | Integration | MIT |
 | [destructive&#95;command&#95;guard](https://github.com/Dicklesworthstone/destructive_command_guard) | CLI | Not specified |

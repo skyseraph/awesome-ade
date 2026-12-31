@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-28",
+ "synced": "2026-12-31",
  "source": "arXiv API (export.arxiv.org), OAI-PMH fallback",
  "papers": {
   "2107.03374": {
@@ -12493,7 +12493,7 @@
     "Shuicheng Yan"
    ],
    "published": "2026-08-26",
-   "updated": "2026-09-03",
+   "updated": "2026-12-26",
    "comment": "",
    "journalRef": "",
    "primaryCategory": "cs.CL",
@@ -13625,7 +13625,7 @@
   "2610.22987": {
    "id": "2610.22987",
    "title": "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents",
-   "abstract": "Coding agents use execution harnesses to constrain the consequences of prompt injection by enforcing permission boundaries. These systems deterministically intercept any out-of-sandbox action and prompt the user for approval. To reduce approval fatigue, users can approve allow-rules proposed by the agent, after which any future action matching the rule is allowed without a prompt. In this work, we show that this mechanism introduces a new risk: untrusted context can influence the permissions presented for approval, with consequences extending beyond the immediate task. We investigate privilege escalation targeting this permission-update process. Specifically, adversarial context planted in a repository can reliably steer an agent performing a routine task into requesting a plausibly justified, yet dangerously broad allow-rule. If the user approves the request, the saved rule can effectively blind the harness, enabling adversaries to execute malicious actions that would otherwise require approval, without triggering human oversight. Across production platforms, including Claude Code and Codex CLI, we demonstrate that agents successfully elicit the target allow-rules in 58% of experimental instances. Once acquired, these rules exhibit a massive semantic blast radius, covering 56.9% of category-specific capability test cases. To further quantify the downstream risk, we show that conditional on rule approval, our exploit achieves verified, silent goal completion in 47 of the 58 eligible instances (81.0%), undermining the safety promise of human-in-the-loop oversight.",
+   "abstract": "Coding agents rely on execution harnesses to intercept out-of-sandbox actions for user approval, allowing users to persist agent-proposed \\emph{allow-rules} that auto-authorize future matching actions to reduce approval fatigue. We investigate \\textit{\\textbf{privilege escalation}} targeting this permission-update process: adversarial context planted in a repository can steer an agent performing a routine task into requesting a plausibly justified, yet dangerously broad allow-rule. Conditional on user approval, such rules silently expand the agent's authority far beyond the original task, enabling subsequent malicious actions to execute without additional prompts. Across production platforms including Claude Code and Codex CLI, we demonstrate that agents elicit goal-sufficient allow-rules in $54.0 \\pm 3.0\\%$ of instances and achieve broader capability coverage than baseline attacks. Conditional on rule approval, our exploit achieves $42.4\\%$ verified, silent goal completion (especially effective on Codex CLI), quantifying the downstream exposure of persisted rules. Finally, our trajectory analyses uncover structural mechanisms---spanning harness abstraction behavior, workflow dependencies, and model capability---that govern when these risks materialize.",
    "authors": [
     "Xianglin Yang",
     "Yechao Zhang",
@@ -13636,7 +13636,7 @@
     "Jiaheng Zhang"
    ],
    "published": "2026-10-16",
-   "updated": "2026-10-16",
+   "updated": "2026-12-27",
    "comment": "Preprint",
    "journalRef": "",
    "primaryCategory": "cs.AI",
@@ -13835,7 +13835,7 @@
   "2611.02440": {
    "id": "2611.02440",
    "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-   "abstract": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. Conversational developer-agent collaboration (\"vibe coding\") produces abundant coding sessions and repository checkpoints, but requirements evolve across turns, unrelated conversations co-occur with commits, and engineering efforts can span multiple sessions. We present SessionFarmer, an automated framework that turns these records into self-contained, executable software engineering tasks. It analyzes dialogue and commit history to filter unrelated sessions and group multi-turn, potentially multi-session interactions into work episodes centered on one engineering goal. For each episode, it reconstructs a hermetic execution container, synthesizes a task statement from the full context, and authors repository-grounded engineering-quality rubrics and unit tests. Closed-loop test refinement uses requirement-breaking mutants and a blind solver to reduce false rejections of valid alternatives and false acceptances of incomplete solutions. We construct CropChat, an open benchmark of 242 tasks across 61 public repositories and 14 programming languages, and CropEnterprise from proprietary enterprise logs. In a CropEnterprise audit, the original developers endorse the vast majority of reconstructed episode boundaries, task statements, and quality rubrics. Full-episode context covers substantially more user requirements than single-turn or single-session inputs. Test refinement cuts false-rejection rates and raises balanced accuracy against reference patch labels by 7-9 percentage points across solvers. Across 12 model-harness configurations on CropChat, the strongest setup achieves 39.3% Pass@1, while harness choice shifts Pass@1 by up to 8.4 percentage points for the same model.",
+   "abstract": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-contained, executable software engineering (SWE) tasks. SessionFarmer aligns dialogues with commit history to consolidate related interactions into goal-centered work episodes, recovering each task's specification and execution environment. To ensure reliable evaluation, it pairs code-quality rubrics with unit tests refined through closed-loop calibration. With SessionFarmer, we construct CropChat (242 tasks across 61 public repositories) and CropEnterprise from proprietary enterprise logs. Controlled experiments and expert audits confirm that episode-level consolidation and test calibration yield faithful, non-redundant tasks and reliable verifiers. Across 12 model-harness configurations on CropChat, even the strongest setup reaches only 39.3% Pass@1, with performance sensitive to harness choice and rollout variance.",
    "authors": [
     "Ao Lu",
     "Yuanhao Zeng",
@@ -13847,8 +13847,8 @@
     "Kan Ren"
    ],
    "published": "2026-11-02",
-   "updated": "2026-11-02",
-   "comment": "Code: https://github.com/bytedance/SessionFarmer ; Benchmark: https://huggingface.co/datasets/ByteDance/SessionFarmer-CropChat",
+   "updated": "2026-12-26",
+   "comment": "",
    "journalRef": "",
    "primaryCategory": "cs.SE",
    "categories": [

@@ -11718,5 +11718,36 @@
    ]
   },
   "docs": "https://loom.clickhouse.com/docs"
+ },
+ {
+  "id": "mergestorm-mcp",
+  "repo": "marginsystems/mergestorm-mcp",
+  "name": "Mergestorm MCP",
+  "added": "2026-12-31",
+  "summary": "The MIT-licensed Mergestorm MCP server lets coding agents inspect Vortex review findings on GitHub pull requests and track CI across a stack. Its local stdio version can also submit branch changes for review before a PR exists, using a Mergestorm account with free or paid credits.",
+  "summaryZh": "采用 MIT 许可证的 Mergestorm MCP 服务器让编程智能体查看 Vortex 在 GitHub 拉取请求中的审查结果，并跟踪一组关联拉取请求的 CI 状态。本地 stdio 版本还支持在创建拉取请求前提交分支变更进行审查，需使用 Mergestorm 账户中的免费或付费额度。",
+  "facets": {
+   "dimension": [
+    "Component"
+   ],
+   "layer": [
+    "Review & quality",
+    "Workflow integration"
+   ],
+   "package": [
+    "Server or daemon",
+    "Integration"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "models": [],
+   "isolation": [],
+   "runs": [
+    "Local",
+    "Cloud service"
+   ]
+  },
+  "docs": "https://mergestorm.ai/mcp"
  }
 ]
